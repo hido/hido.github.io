@@ -209,7 +209,9 @@ const CIRCLED = ['①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧', '⑨'];
     background: var(--bg-surface);
     color: var(--ink);
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
-    overflow: hidden;
+    /* Scroll when the content is taller than max-height (phones, landscape). */
+    overflow: hidden auto;
+    overscroll-behavior: contain;
   }
   .card-dialog::backdrop {
     background: rgba(2, 6, 23, 0.55);
